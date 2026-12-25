@@ -2,7 +2,23 @@
 
 All notable releases of **FrameX by ZeroLab** (created by **Atef**) are documented here.
 
-## [v1.0.1] — Official Android Release
+## [v1.0.2] — Hardened Android Release
+
+### Security & Size Improvements
+- **79% Smaller APK (`5.12 MB`):** Full R8 shrinking, obfuscation, and repackaging reduced total APK size from `24.72 MB` to `5.12 MB` and DEX size from `24.05 MB` to `3.77 MB`.
+- **APK Signature Scheme v3:** Signed with RSA 2048 using APK Signature Scheme v3 (`v1` disabled).
+- **Backup Lockdown:** Disabled cloud backup and device transfer (`allowBackup="false"` with `data_extraction_rules.xml` and `backup_rules.xml`).
+- **Hardened Runtime Integrity Guard:** Verifies official signing cert SHA-256, package name, non-debuggable flag, debugger/native `TracerPid` checks, and direct patcher/hooking classes while remaining compatible with rooted devices.
+- **Release Log Stripping:** Removed `Log.v`, `Log.d`, and `Log.i` calls from release builds.
+
+### Release Verification
+- **File:** `FrameX_v1.0.2_Release.apk`
+- **Size:** `5,372,806 bytes` (`5.12 MB`)
+- **SHA-256:** `f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6`
+
+---
+
+## [v1.0.1] — Initial Android Release (Superseded by v1.0.2)
 
 ### Highlights
 - **Rolling-buffer Instant Replay:** Silent background `ForegroundService` keeps the last `15s` or `30s` ready and saves to `Movies/FrameX` in under `0.5s`.
@@ -11,13 +27,4 @@ All notable releases of **FrameX by ZeroLab** (created by **Atef**) are document
 - **Floating Bubble & Quick Settings Tile:** Customizable overlay trigger and Android QS tile for saving over any app.
 - **Built-in Lossless Trimmer:** Trim saved clips inside the Clips gallery without re-encoding.
 - **Liquid Glass 120Hz UI:** Jetpack Compose interface with Keep-Alive instant tab switching and live 60fps ECG buffer pulse monitor.
-- **Thermal & Battery Guards:** Automatic bitrate step-down under high temperature, plus optional Auto Do-Not-Disturb while buffering.
 - **13 Languages:** Arabic, English, German, French, Spanish, Japanese, Korean, Russian, Turkish, Hindi, Indonesian, Portuguese, and Chinese.
-
-### Requirements
-- Android 10–16 (`minSdk 29`, `targetSdk 36`)
-
-### Release Verification
-- **File:** `FrameX_v1.0.1_Release.apk`
-- **Size:** `25,917,743 bytes` (`24.72 MB`)
-- **SHA-256:** `9d692a526d7c0b2de4264f4af04e45ffec07a832aaa5a30b992ecc0cb23ac5ff`

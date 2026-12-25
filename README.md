@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/zerolabstudios-ai/FrameX/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20APK%20(v1.0.1)-2563EB?style=for-the-badge" alt="Download Latest APK" />
+    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20APK%20(v1.0.2)-2563EB?style=for-the-badge" alt="Download Latest APK" />
   </a>
   &nbsp;
   <a href="https://framex-app.vercel.app">
@@ -79,6 +79,7 @@ FrameX operates completely on your device. This is enforced at the Android OS le
 - **Local storage only:** Saved videos go straight to your device's `Movies/FrameX` folder and stay under your control.
 - **Zero ads & zero accounts:** Install the APK and start buffering immediately.
 - **Transparent permissions:** Only requests standard Android permissions required for capture (`MediaProjection`, `ForegroundService`, `RECORD_AUDIO`, and `SYSTEM_ALERT_WINDOW` for the floating bubble).
+- **Hardened release build:** Signed with APK Signature Scheme v3, `allowBackup=false` with strict data extraction rules, full R8 shrinking/obfuscation, and runtime tamper verification.
 
 <div dir="rtl">
 
@@ -94,7 +95,7 @@ FrameX operates completely on your device. This is enforced at the Android OS le
 
 ## Direct Installation (Android 10+)
 
-1. Download the signed APK from **[GitHub Releases (Latest)](https://github.com/zerolabstudios-ai/FrameX/releases/latest)** (`FrameX_v1.0.1_Release.apk`, `24.72 MB`) or **[framex-app.vercel.app](https://framex-app.vercel.app)**.
+1. Download the signed APK from **[GitHub Releases (Latest)](https://github.com/zerolabstudios-ai/FrameX/releases/latest)** (`FrameX_v1.0.2_Release.apk`, `5.12 MB`) or **[framex-app.vercel.app](https://framex-app.vercel.app)**.
 2. Open the downloaded `.apk` file and allow **"Install unknown apps"** for your browser/file manager if prompted.
 3. Launch **FrameX**, grant the **Display over other apps** and **Screen capture** permissions, pick your buffer duration (`15s` or `30s`), and tap **Start Replay Buffer**.
 4. *(Recommended)* Tap **Allow** on the Unrestricted Battery prompt so your phone's OEM battery manager keeps the background buffer alive during heavy apps or games.
@@ -102,9 +103,9 @@ FrameX operates completely on your device. This is enforced at the Android OS le
 **Verify APK Integrity (SHA-256)**
 
 ```text
-File:    FrameX_v1.0.1_Release.apk
-Size:    25,917,743 bytes (24.72 MB)
-SHA-256: 9d692a526d7c0b2de4264f4af04e45ffec07a832aaa5a30b992ecc0cb23ac5ff
+File:    FrameX_v1.0.2_Release.apk
+Size:    5,372,806 bytes (5.12 MB)
+SHA-256: f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6
 ```
 
 ---
