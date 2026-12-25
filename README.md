@@ -18,12 +18,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zerolabstudios-ai/FrameX/releases/latest">
-    <img src="https://img.shields.io/badge/⬇%20Download%20Latest%20APK%20(v1.0.2)-2563EB?style=for-the-badge" alt="Download Latest APK" />
+  <a href="https://github.com/zerolabstudios-ai/FrameX/releases/download/v1.0.2/FrameX_v1.0.2_Release.apk">
+    <img src="https://img.shields.io/badge/⬇%20Direct%20APK%20Download%20(v1.0.2%20·%205.12%20MB)-2563EB?style=for-the-badge" alt="Direct APK Download v1.0.2" />
   </a>
   &nbsp;
   <a href="https://framex-app.vercel.app">
     <img src="https://img.shields.io/badge/Official%20Website-0A1020?style=for-the-badge" alt="Official Website" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/zerolabstudios-ai/FrameX/releases/latest">
+    <img src="https://img.shields.io/badge/Release%20Notes-10B981?style=for-the-badge" alt="Release Notes" />
   </a>
 </p>
 
@@ -32,11 +36,17 @@
 ## Preview
 
 <p align="center">
-  <img src="./assets/preview.gif" alt="FrameX Instant Replay Demo" width="300" />
+  <img src="./assets/preview.gif" alt="FrameX Instant Replay Demo" width="280" />
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/screen-home.png" alt="FrameX Live Buffer UI" width="240" />
+  <img src="./assets/screen-home.png" alt="FrameX Live Buffer UI" width="220" />
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/screen-clips.png" alt="FrameX Clips Gallery" width="240" />
+  <img src="./assets/screen-clips.png" alt="FrameX Clips Gallery" width="220" />
+</p>
+
+<p align="center">
+  <img src="./assets/screen-radial.png" alt="FrameX Floating Bubble & Radial Menu" width="220" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/screen-health.png" alt="FrameX Device Health 95/100 & Optimal Preset" width="220" />
 </p>
 
 ---
@@ -99,6 +109,28 @@ FrameX operates completely on your device. This is enforced at the Android OS le
 2. Open the downloaded `.apk` file and allow **"Install unknown apps"** for your browser/file manager if prompted.
 3. Launch **FrameX**, grant the **Display over other apps** and **Screen capture** permissions, pick your buffer duration (`15s` or `30s`), and tap **Start Replay Buffer**.
 4. *(Recommended)* Tap **Allow** on the Unrestricted Battery prompt so your phone's OEM battery manager keeps the background buffer alive during heavy apps or games.
+
+### Fixing "Restricted setting" on Android 13 / 14 / 15 / 16
+
+If Android grays out **Display over other apps** with *"Controlled by restricted setting"* (a standard Android security prompt for sideloaded APKs):
+
+1. Open your phone's **Settings → Apps → FrameX**.
+2. Tap the **⋮ menu** (top-right corner) or the **"Remove restriction?"** banner at the top/bottom of the App Info page.
+3. Choose **Allow / Remove restricted settings** (confirm with PIN/fingerprint if asked).
+4. Return to **FrameX** and toggle **Display over other apps** ON to enable the Floating Bubble.
+
+<div dir="rtl">
+
+### حل مشكلة التقييد في أندرويد 13 / 14 / 15 / 16 (`Restricted setting`)
+
+لو ظهرلك إن صلاحية **«الظهور فوق التطبيقات»** مقيدة أو مقفولة بسبب التثبيت من خارج المتجر، حلها في ثانيتين:
+
+1. افتح **إعدادات الموبايل ← التطبيقات ← FrameX**.
+2. اضغط على **القائمة (⋮)** أعلى الشاشة، أو اضغط على تنبيه **«إلغاء التقييد / Remove restriction»**.
+3. اختار **السماح بالإعدادات المقيّدة / Remove**.
+4. ارجع لـ **FrameX** وفعّل صلاحية **الزرار العائم** بشكل طبيعي.
+
+</div>
 
 **Verify APK Integrity (SHA-256)**
 
