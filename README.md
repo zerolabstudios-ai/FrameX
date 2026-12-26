@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zerolabstudios-ai/FrameX/releases/download/v1.0.2/FrameX_v1.0.2_Release.apk">
-    <img src="https://img.shields.io/badge/⬇%20Direct%20APK%20Download%20(v1.0.2%20·%205.12%20MB)-2563EB?style=for-the-badge" alt="Direct APK Download v1.0.2" />
+  <a href="https://github.com/zerolabstudios-ai/FrameX/releases/download/v1.0.3/FrameX_v1.0.3_Release.apk">
+    <img src="https://img.shields.io/badge/⬇%20Direct%20APK%20Download%20(v1.0.3%20·%205.12%20MB)-2563EB?style=for-the-badge" alt="Direct APK Download v1.0.3" />
   </a>
   &nbsp;
   <a href="https://framex-app.vercel.app">
@@ -29,8 +29,8 @@
   <a href="https://github.com/zerolabstudios-ai/FrameX/releases/latest">
     <img src="https://img.shields.io/badge/Release%20Notes-10B981?style=for-the-badge" alt="Release Notes" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6">
-    <img src="https://img.shields.io/badge/VirusTotal-0%2F65%20Clean-22c55e?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal 0/65 Clean" />
+  <a href="https://www.virustotal.com/gui/file/03ccb85a97b5f44acb63c132b11596c76089a9123aad63d8d98f05ad69e6e064">
+    <img src="https://img.shields.io/badge/VirusTotal-0%2F68%20Clean-22c55e?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal 0/68 Clean" />
   </a>
 </p>
 
@@ -108,7 +108,7 @@ FrameX operates completely on your device. This is enforced at the Android OS le
 
 ## Direct Installation (Android 10+)
 
-1. Download the signed APK from **[GitHub Releases (Latest)](https://github.com/zerolabstudios-ai/FrameX/releases/latest)** (`FrameX_v1.0.2_Release.apk`, `5.12 MB`) or **[framex-app.vercel.app](https://framex-app.vercel.app)**.
+1. Download the signed APK from **[GitHub Releases (Latest)](https://github.com/zerolabstudios-ai/FrameX/releases/latest)** (`FrameX_v1.0.3_Release.apk`, `5.12 MB`) or **[framex-app.vercel.app](https://framex-app.vercel.app)**.
 2. Open the downloaded `.apk` file and allow **"Install unknown apps"** for your browser/file manager if prompted.
 3. Launch **FrameX**, grant the **Display over other apps** and **Screen capture** permissions, pick your buffer duration (`15s` or `30s`), and tap **Start Replay Buffer**.
 4. *(Recommended)* Tap **Allow** on the Unrestricted Battery prompt so your phone's OEM battery manager keeps the background buffer alive during heavy apps or games.
@@ -138,12 +138,13 @@ If Android grays out **Display over other apps** with *"Controlled by restricted
 **Verify APK Integrity (SHA-256)**
 
 ```text
-File:    FrameX_v1.0.2_Release.apk
-Size:    5,372,806 bytes (5.12 MB)
-SHA-256: f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6
+File:       FrameX_v1.0.3_Release.apk
+Package ID: com.zerolab.framex (versionCode 4)
+Size:    5,372,822 bytes (5.12 MB)
+SHA-256: 03ccb85a97b5f44acb63c132b11596c76089a9123aad63d8d98f05ad69e6e064
 ```
 
-**VirusTotal Scan (`0 / 65` Clean):** [View Official VirusTotal Report](https://www.virustotal.com/gui/file/f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6)
+**VirusTotal Scan (`0 / 68` Clean):** [View Official VirusTotal Report](https://www.virustotal.com/gui/file/03ccb85a97b5f44acb63c132b11596c76089a9123aad63d8d98f05ad69e6e064)
 
 ---
 
