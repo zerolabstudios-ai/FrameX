@@ -29,6 +29,9 @@
   <a href="https://github.com/zerolabstudios-ai/FrameX/releases/latest">
     <img src="https://img.shields.io/badge/Release%20Notes-10B981?style=for-the-badge" alt="Release Notes" />
   </a>
+  <a href="https://www.virustotal.com/gui/file/f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6">
+    <img src="https://img.shields.io/badge/VirusTotal-0%2F65%20Clean-22c55e?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal 0/65 Clean" />
+  </a>
 </p>
 
 ---
@@ -139,6 +142,8 @@ File:    FrameX_v1.0.2_Release.apk
 Size:    5,372,806 bytes (5.12 MB)
 SHA-256: f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6
 ```
+
+**VirusTotal Scan (`0 / 65` Clean):** [View Official VirusTotal Report](https://www.virustotal.com/gui/file/f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6)
 
 ---
 
