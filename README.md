@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Save what just happened on your screen, after it happens.</strong><br/>
-  Created by <strong>Atef</strong> (ZeroLab) • Rolling-buffer Instant Replay for Android 10–16 • 100% Offline • Saves in under 0.5s
+  Created by <strong>ZeroLab</strong> • Rolling-buffer Instant Replay for Android 10–16 • 100% Offline • Saves in under 0.5s
 </p>
 
 <p align="center">
@@ -163,5 +163,5 @@ SHA-256: f95ca9f51f62baec9e14ab74cad8cb1ed5bd912163dfd1dcf924c9c8b23723f6
 ---
 
 <p align="center">
-  Built by <strong>Atef</strong> — <strong>ZeroLab</strong>
+  Built by <strong>ZeroLab</strong>
 </p>
