@@ -1,6 +1,6 @@
 # Changelog
 
-All notable releases of **FrameX by ZeroLab** (created by **Atef**) are documented here.
+All notable releases of **FrameX by ZeroLab** are documented here.
 
 ## [v1.0.2] — Hardened Android Release
 
